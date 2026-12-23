@@ -145,11 +145,12 @@ public static class Backhud
             totalHeight + padY * 2f
         );
 
+        // background preset
         Background.Render(
             drawList,
             min,
             size,
-            10f,
+            12f,
             alpha,
             BackgroundType.Glass
         );

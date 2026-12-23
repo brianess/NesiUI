@@ -23,8 +23,6 @@ public class MenuWindow : BaseWindow
     // public api
     public static bool IsAnimating => _isAnimating;
     public static float GlobalAlpha => _globalAlpha;
-    // temp vars
-    Vector2 _windowSize;
 
     // components
     private VBox? _root;
@@ -36,7 +34,6 @@ public class MenuWindow : BaseWindow
         _assets = assets;
 
         _size = new Vector2(700, 500);
-        _windowSize = _size;
 
         _menuOpen = true;
         _oldAlpha = _windowManager.CurrentWindow!.Style.BackgroundOpacity;
@@ -222,7 +219,7 @@ public class MenuWindow : BaseWindow
         var layout = new SplitView("MainLayout")
         {
             SplitterSize = 20f,
-            FirstSize = _windowSize.X * 0.2f,
+            FirstSize = _size.X * 0.2f,
             MinFirstSize = 120f,
             MinSecondSize = 200f
         };

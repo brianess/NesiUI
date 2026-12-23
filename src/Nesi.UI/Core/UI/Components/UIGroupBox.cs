@@ -173,6 +173,8 @@ public class UIGroupBox : ContainerElement
             ImGui.ColorConvertFloat4ToU32(bottomColor)
         );
 
+        drawList.AddRectFilled(headerMin, headerMax, ImGui.ColorConvertFloat4ToU32(topColor), 10f, ImDrawFlags.RoundCornersTop);
+
         // Top highlight
         var highlightColor = ImGui.ColorConvertFloat4ToU32(
             isDark

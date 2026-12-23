@@ -1,6 +1,6 @@
 # NesiUI
 
-> A reusable C# UI framework built on ImGui.NET and ClickableTransparentOverlay.
+> A reusable C# UI library built on ImGui.NET and ClickableTransparentOverlay.
 
 <!-- Add selected screenshots or GIFs from docs/images/ after they are prepared. -->
 
